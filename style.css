@@ -1,0 +1,91 @@
+/* Reset default margins/paddings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+#container {
+  background-color: white;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  text-align: center;
+  position: relative;
+}
+
+#plus {
+  color: #00b894;
+  font-size: 28px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+input#in {
+  width: 100%;
+  padding: 10px 15px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+input#in:focus {
+  border-color: #00b894;
+}
+
+ul {
+  list-style: none;
+}
+
+ul li {
+  background-color: #f0f0f0;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+ul li:hover {
+  background-color: #e0e0e0;
+}
+
+ul li span {
+  background-color: #ff7675;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 50%;
+  font-weight: bold;
+  cursor: pointer;
+
+}
+
+ul li span:hover {
+  background-color: #d63031;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
